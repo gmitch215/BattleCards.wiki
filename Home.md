@@ -1,3 +1,7 @@
-Welcome to the Official BattleCards Wiki!
+Welcome to the Official BattleCards API Wiki!
 
-This Wiki will teach you about everything related to the BattleCards Plugin.
+This Wiki will teach you about everything related to the BattleCards API.
+
+## Guide
+
+If you are looking for a guide for the BattleCards **plugin** and want to know how to use it to its fullest, see the official [guide](guide.battlecards.gamercoder215.me).
